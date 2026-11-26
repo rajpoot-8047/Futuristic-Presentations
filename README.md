@@ -1,4 +1,4 @@
-# Gohar Adeel — Academic & Presentation Portal
+# Academic & Presentation Portal
 
 [![Visit Live Website](https://img.shields.io/badge/Visit%20Live%20Website-gohar--adeel.netlify.app-brightgreen?style=for-the-badge)](https://gohar-adeel.netlify.app/#)
 [![Download (.exe / .apk)](https://img.shields.io/badge/Download-.exe%20%2F%20.apk-blue?style=for-the-badge)](https://github.com/rajpoot-8047/Gohar-Adeel-Portal/releases/latest)
